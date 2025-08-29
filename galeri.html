@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Galeri SMK Negeri 1 Lubuk Batu Jaya</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f8fa;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    header h1 {
+      margin: 0;
+    }
+    .galeri {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .galeri img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .galeri img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Galeri SMK Negeri 1 Lubuk Batu Jaya</h1>
+  </header>
+
+  <div class="galeri">
+    <img src="gambar1.jpg" alt="Foto 1">
+    <img src="gambar2.jpg" alt="Foto 2">
+    <img src="gambar3.jpg" alt="Foto 3">
+    <img src="gambar4.jpg" alt="Foto 4">
+    <img src="gambar5.jpg" alt="Foto 5">
+    <img src="gambar6.jpg" alt="Foto 6">
+    <img src="gambar7.jpg" alt="Foto 7">
+    <img src="gambar8.jpg" alt="Foto 8">
+  </div>
+</body>
+</html>
