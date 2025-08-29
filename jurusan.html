@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Penjelasan Jurusan — SMK Negeri 1 Lubuk Batu Jaya</title>
+  <style>
+    :root{
+      --primary-1:#0077b6;
+      --primary-2:#00b4d8;
+      --card-bg:#ffffff;
+      --muted:#65707a;
+      --accent:#ff7a00;
+      --radius:12px;
+      --max-width:1000px;
+    }
+    *{box-sizing:border-box}
+    body{
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      margin:0;
+      background: linear-gradient(135deg,#eaf4fc,#fdfdfd);
+      color: #1f2d33;
+      -webkit-font-smoothing:antialiased;
+    }
+
+    header{
+      background: linear-gradient(135deg,var(--primary-1),var(--primary-2));
+      color:white;
+      padding:24px 16px;
+      display:flex;
+      align-items:center;
+      gap:16px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.12);
+    }
+    header img.logo{
+      height:48px;
+      width:auto;
+      border-radius:8px;
+      background:rgba(255,255,255,0.06);
+      padding:4px;
+    }
+    header h1{font-size:20px;margin:0}
+    main{
+      max-width:var(--max-width);
+      margin:28px auto;
+      padding:0 16px 48px;
+    }
+
+    /* Nav / TOC */
+    .toc{
+      display:flex;
+      gap:8px;
+      flex-wrap:wrap;
+      margin-bottom:18px;
+    }
+    .toc a{
+      text-decoration:none;
+      background:#fff;
+      padding:8px 12px;
+      border-radius:999px;
+      box-shadow:0 3px 8px rgba(0,0,0,0.06);
+      color:var(--primary-1);
+      font-weight:600;
+      transition:transform .12s;
+    }
+    .toc a:hover{transform:translateY(-3px)}
+
+    /* Card for each jurusan */
+    .jurusan{
+      background:var(--card-bg);
+      border-radius:var(--radius);
+      box-shadow:0 6px 18px rgba(12,30,40,0.06);
+      padding:18px;
+      margin-bottom:20px;
+      overflow:hidden;
+      display:flex;
+      gap:18px;
+      align-items:flex-start;
+    }
+    /* image area */
+    .jurusan .thumb{
+      flex:0 0 200px;
+      max-width:200px;
+    }
+    .jurusan .thumb img{
+      width:100%;
+      height:140px;
+      object-fit:cover;
+      border-radius:10px;
+      display:block;
+      box-shadow:0 6px 16px rgba(0,0,0,0.08);
+    }
+
+    .jurusan .content{
+      flex:1;
+      min-width:0;
+    }
+    .jurusan h2{
+      margin:0 0 8px;
+      color:var(--primary-1);
+      font-size:18px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+    }
+    .tag{
+      font-size:12px;
+      color:white;
+      background:var(--accent);
+      padding:4px 8px;
+      border-radius:999px;
+      font-weight:700;
+    }
+    .section-title{
+      margin:14px 0 6px;
+      font-weight:700;
+      color:#20323a;
+      font-size:14px;
+    }
+    p, li{
+      color:var(--muted);
+      line-height:1.5;
+      font-size:14px;
+    }
+    ul{
+      padding-left:18px;
+      margin:6px 0 6px;
+    }
+    .two-col{
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:12px;
+    }
+    .note{
+      background:#f0f9ff;
+      border-left:5px solid var(--primary-2);
+      padding:10px;
+      border-radius:8px;
+      color:#234b5f;
+      font-size:13px;
+      margin-top:8px;
+    }
+
+    /* responsive */
+    @media (max-width:880px){
+      .jurusan{flex-direction:column}
+      .jurusan .thumb{width:100%;max-width:100%}
+      .jurusan .thumb img{height:180px}
+      .two-col{grid-template-columns:1fr}
+      header{padding:18px}
+    }
+
+    /* small footer */
+    footer{
+      text-align:center;
+      color:var(--muted);
+      font-size:13px;
+      margin-top:22px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- ganti logo-header.png dengan logo sekolah (transparan/png lebih bagus) -->
+    <img class="logo" src="image/LOGO SMK.jpg" alt="Logo SMK (ganti file)" />
+    <div>
+      <h1>Penjelasan Lengkap Jurusan — SMK Negeri 1 Lubuk Batu Jaya</h1>
+      <div style="font-size:12px;color:rgba(255,255,255,0.92);margin-top:4px">PPLG • MPLB • AKL — uraian komprehensif, alat, kurikulum, proyek & sertifikasi</div>
+    </div>
+  </header>
+
+  <main>
+    <nav class="toc" aria-label="Daftar isi">
+      <a href="#pplg">PPLG</a>
+      <a href="#mplb">MPLB</a>
+      <a href="#akl">AKL</a>
+    </nav>
+
+    <!-- 1) PPLG -->
+    <article id="pplg" class="jurusan" aria-labelledby="pplg-title">
+      <div class="thumb" aria-hidden="false">
+        <!-- Ganti pplg.jpg dengan foto/rangkaian proyek siswa PPLG -->
+        <img src="image/download (1).jpg" alt="Contoh proyek PPLG / siswa sedang praktikum" />
+      </div>
+
+      <div class="content">
+        <h2 id="pplg-title">PPLG — Pengembangan Perangkat Lunak dan Gim <span class="tag">Teknologi & Coding</span></h2>
+
+        <div class="section-title">Gambaran umum</div>
+        <p>
+          PPLG mempersiapkan siswa menjadi pengembang perangkat lunak dan game. Kurikulum menekankan seluruh siklus
+          rekayasa perangkat lunak: analisis kebutuhan, desain UI/UX, pemrograman, pengujian, deployment, pemeliharaan,
+          serta kerja tim dan manajemen proyek. Siswa belajar membuat aplikasi web, mobile, dan game sederhana sampai
+          sistem informasi yang dapat digunakan nyata.
+        </p>
+
+        <div class="section-title">Kompetensi utama</div>
+        <div class="two-col">
+          <div>
+            <strong>Hard skills</strong>
+            <ul>
+              <li>Dasar & lanjutan pemrograman (algoritma, OOP).</li>
+              <li>Pengembangan web: HTML, CSS, JavaScript, framework (React/Vue).</li>
+              <li>Backend: PHP/Laravel, Node.js, atau Python/Django.</li>
+              <li>Mobile: Android (Java/Kotlin) & cross-platform (Flutter).</li>
+              <li>Game Dev: Unity (C#) dasar sampai pembuatan gameplay.</li>
+              <li>Database: MySQL, PostgreSQL, Firebase.</li>
+              <li>Version control (Git), pengujian unit/integration, dasar Docker/CI.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Soft skills</strong>
+            <ul>
+              <li>Problem solving & logika pemrograman.</li>
+              <li>Kerja tim (git flow) & komunikasi teknis.</li>
+              <li>Dokumentasi teknis dan presentasi proyek.</li>
+              <li>Manajemen proyek ringan (SCRUM/Agile basic).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-title">Contoh struktur pembelajaran (SMK 3 tahun)</div>
+        <ul>
+          <li><strong>Kelas X (Dasar):</strong> pengenalan komputer, dasar pemrograman (Python/JS), matematika dasar, pengantar basis data, dasar desain UI.</li>
+          <li><strong>Kelas XI (Intensif):</strong> web development, OOP, mobile dasar, pemodelan DB, pengenalan game engine.</li>
+          <li><strong>Kelas XII (Profesional):</strong> proyek akhir (Sistem Informasi/Aplikasi/Game), magang industri, persiapan sertifikasi & portofolio.</li>
+        </ul>
+
+        <div class="section-title">Alat & perangkat lunak umum</div>
+        <p>
+          VS Code / IntelliJ / Android Studio, React/Vue, Laravel/Express, Flutter, Unity, MySQL/PostgreSQL/Firebase,
+          Git/GitHub, Postman, Docker (dasar), alat CI/CD sederhana.
+        </p>
+
+        <div class="section-title">Metode pembelajaran & penilaian</div>
+        <p>
+          Model pembelajaran berorientasi proyek: praktik lab intensif, code review, demo, presentasi, magang.
+          Penilaian berbasis portofolio (GitHub), ujian praktik, presentasi proyek, dan laporan magang.
+        </p>
+
+        <div class="section-title">Sertifikasi yang relevan</div>
+        <ul>
+          <li>BNSP (sertifikasi kompetensi) melalui LSP mitra jika tersedia.</li>
+          <li>Sertifikat vendor (contoh: Microsoft / kursus platform), sertifikat dari Dicoding (Indonesia).</li>
+          <li>Kursus & sertifikat online (Coursera, Udemy) sebagai pelengkap portofolio.</li>
+        </ul>
+
+        <div class="section-title">Contoh proyek/portofolio akhir</div>
+        <ul>
+          <li>Sistem informasi sekolah: absensi + pengelolaan nilai.</li>
+          <li>Aplikasi mobile pengumuman & jadwal sekolah.</li>
+          <li>Game edukasi sederhana pakai Unity.</li>
+          <li>Website profil sekolah + CMS sederhana.</li>
+        </ul>
+
+        <div class="section-title">Jalur karier & lanjut pendidikan</div>
+        <p>
+          Frontend/Backend Developer, Mobile Developer, Game Developer, QA Tester, System Analyst, IT Support.
+          Lanjut ke D3/S1 (Teknik Informatika / Ilmu Komputer) atau bootcamp pemrograman.
+        </p>
+
+        <div class="note">Tip: dorong siswa membuat akun GitHub dan dokumentasikan tiap proyek (README + link demo).</div>
+      </div>
+    </article>
+
+    <!-- 2) MPLB -->
+    <article id="mplb" class="jurusan" aria-labelledby="mplb-title">
+      <div class="thumb" aria-hidden="false">
+        <!-- Ganti mplb.jpg dengan foto lab administrasi/aktivitas siswa MPLB -->
+        <img src="image/download.jpg" alt="Praktik administrasi / lab MPLB" />
+      </div>
+
+      <div class="content">
+        <h2 id="mplb-title">MPLB — Manajemen Perkantoran & Layanan Bisnis <span class="tag">Administrasi</span></h2>
+
+        <div class="section-title">Gambaran umum</div>
+        <p>
+          MPLB melatih siswa menjadi tenaga administrasi kantor yang kompeten: pengolahan surat, kearsipan digital,
+          layanan pelanggan, manajemen dokumen, dan penggunaan software perkantoran canggih. Fokus pada efisiensi proses
+          kantor dan pelayanan publik/klien.
+        </p>
+
+        <div class="section-title">Kompetensi utama</div>
+        <div class="two-col">
+          <div>
+            <strong>Hard skills</strong>
+            <ul>
+              <li>Administrasi perkantoran modern & kearsipan digital.</li>
+              <li>Pengolahan surat-menyurat & pembuatan dokumen resmi.</li>
+              <li>Excel lanjutan (pivot, formula), Word, PowerPoint, Google Workspace.</li>
+              <li>Penggunaan DMS (Document Management System) sederhana & CRM dasar.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Soft skills</strong>
+            <ul>
+              <li>Komunikasi lisan & tulisan yang baik.</li>
+              <li>Etika bisnis & layanan pelanggan (customer service).</li>
+              <li>Ketelitian, manajemen waktu, dan keterampilan organisasi.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-title">Contoh struktur pembelajaran</div>
+        <ul>
+          <li><strong>Kelas X:</strong> pengantar manajemen perkantoran, dasar komputer, etika bisnis.</li>
+          <li><strong>Kelas XI:</strong> pengelolaan dokumen & kearsipan digital, Excel lanjutan, korespondensi bisnis.</li>
+          <li><strong>Kelas XII:</strong> praktik administrasi nyata, proyek e-office, magang, persiapan sertifikasi.</li>
+        </ul>
+
+        <div class="section-title">Alat & perangkat lunak umum</div>
+        <p>
+          Microsoft Office (Word, Excel, PowerPoint), Google Workspace, aplikasi e-office / DMS, software CRM dasar,
+          printer, scanner, dan perangkat lab administrasi.
+        </p>
+
+        <div class="section-title">Metode pembelajaran & penilaian</div>
+        <p>
+          Praktikum pembuatan surat resmi, simulasi front-office (role-play), praktik digitalisasi arsip, tugas portofolio
+          dokumen, serta magang. Penilaian berupa tugas praktik, portofolio dokumen, tes praktik, dan laporan magang.
+        </p>
+
+        <div class="section-title">Sertifikasi</div>
+        <ul>
+          <li>Microsoft Office Specialist (MOS) / ICDL bila tersedia.</li>
+          <li>Sertifikasi BNSP untuk administrasi perkantoran (jika ada kerja sama LSP).</li>
+          <li>Sertifikat layanan pelanggan / front office.</li>
+        </ul>
+
+        <div class="section-title">Contoh proyek/portofolio akhir</div>
+        <ul>
+          <li>Implementasi e-office sederhana untuk digitalisasi surat & arsip sekolah.</li>
+          <li>Penyusunan manual prosedur tata usaha & SOP layanan pelanggan.</li>
+          <li>Simulasi front office lengkap dengan laporan evaluasi pelayanan.</li>
+        </ul>
+
+        <div class="section-title">Jalur karier & lanjut pendidikan</div>
+        <p>
+          Staf administrasi, sekretaris, resepsionis, front office, staf HR entry-level, customer service. Lanjut ke
+          D3 Manajemen/Administrasi atau kursus profesional perkantoran.
+        </p>
+
+        <div class="note">Tip: latih penggunaan template dokumen & pembuatan macro sederhana di Excel untuk meningkatkan efisiensi.</div>
+      </div>
+    </article>
+
+    <!-- 3) AKL -->
+    <article id="akl" class="jurusan" aria-labelledby="akl-title">
+      <div class="thumb" aria-hidden="false">
+        <!-- Ganti akl.jpg dengan foto lab akuntansi/aktivitas siswa AKL -->
+        <img src="image/images.jpg" alt="Praktik akuntansi / lab AKL" />
+      </div>
+
+      <div class="content">
+        <h2 id="akl-title">AKL — Akuntansi & Keuangan Lembaga <span class="tag">Keuangan</span></h2>
+
+        <div class="section-title">Gambaran umum</div>
+        <p>
+          AKL membekali siswa dengan keterampilan pembukuan, penyusunan laporan keuangan, perpajakan dasar, dan penggunaan
+          software akuntansi sehingga mampu menangani pembukuan usaha kecil hingga menengah dan kebutuhan administrasi keuangan lembaga.
+        </p>
+
+        <div class="section-title">Kompetensi utama</div>
+        <div class="two-col">
+          <div>
+            <strong>Hard skills</strong>
+            <ul>
+              <li>Dasar akuntansi: buku besar, neraca, laporan laba rugi, siklus akuntansi.</li>
+              <li>Pembukuan kas & bank, penggajian / payroll, pengelolaan piutang & hutang.</li>
+              <li>Perpajakan dasar (pengenalan SPT, e-faktur/e-SPT jika tersedia).</li>
+              <li>Software akuntansi: Accurate, MYOB, QuickBooks atau Zahir; Excel lanjutan.</li>
+            </ul>
+          </div>
+          <div>
+            <strong>Soft skills</strong>
+            <ul>
+              <li>Ketelitian & integritas dalam pencatatan transaksi.</li>
+              <li>Kemampuan analisis numerik dan menyusun laporan</li>
+              <li>Komunikasi bisnis & etika profesi.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="section-title">Contoh struktur pembelajaran</div>
+        <ul>
+          <li><strong>Kelas X:</strong> pengantar akuntansi, dasar matematika keuangan, pembukuan manual.</li>
+          <li><strong>Kelas XI:</strong> siklus akuntansi lengkap, penyusunan laporan keuangan, pengantar perpajakan.</li>
+          <li><strong>Kelas XII:</strong> penggunaan software akuntansi (Accurate/MYOB), studi kasus perpajakan, magang & proyek.</li>
+        </ul>
+
+        <div class="section-title">Alat & perangkat lunak umum</div>
+        <p>
+          Accurate / MYOB / QuickBooks (tergantung ketersediaan), Excel lanjutan (pivot, fungsi keuangan), kalkulator,
+          dan contoh data bank/statement untuk latihan.
+        </p>
+
+        <div class="section-title">Metode pembelajaran & penilaian</div>
+        <p>
+          Praktik pembukuan menggunakan software, studi kasus, audit kecil, tugas penyusunan laporan keuangan, serta magang.
+          Penilaian lewat tugas praktik, portofolio pembukuan, tes praktik, dan laporan magang.
+        </p>
+
+        <div class="section-title">Sertifikasi</div>
+        <ul>
+          <li>Brevet A & B (perpajakan) bila tersedia melalui kerja sama pelatihan.</li>
+          <li>Sertifikat kompetensi BNSP di bidang akuntansi.</li>
+          <li>Sertifikat penggunaan software akuntansi (jika program pelatihan tersedia).</li>
+        </ul>
+
+        <div class="section-title">Contoh proyek/portofolio akhir</div>
+        <ul>
+          <li>Penyusunan laporan keuangan lengkap untuk UKM fiktif (neraca, laba rugi, arus kas).</li>
+          <li>Simulasi penyusunan SPT Tahunan / SPT Masa (studi kasus & pembukuan).</li>
+          <li>Implementasi pembukuan menggunakan Accurate atau Excel terstruktur.</li>
+        </ul>
+
+        <div class="section-title">Jalur karier & lanjut pendidikan</div>
+        <p>
+          Staf pembukuan/keuangan, junior accountant, teller, staf pajak, admin payroll. Lanjut ke D3/S1 Akuntansi,
+          Perpajakan, atau kursus profesi perpajakan & akuntansi.
+        </p>
+
+        <div class="note">Tip: dokumentasikan setiap laporan keuangan yang dibuat siswa sebagai bagian portofolio; sertakan jurnal & penjelasan transaksi.</div>
+      </div>
+    </article>
+
+    <footer>
+      <div>Pilih Jurusan Terbaik Dan Yang Anda Sukai. Semua Hak Dilindungi. Pencipta Web: Aryptrafrnsyh</div>
+    </footer>
+  </main>
+</body>
+</html>

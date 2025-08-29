@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>SMKN 1 Lubuk Batu Jaya</title>
+  <style>
+    body { 
+      font-family: Arial, sans-serif; 
+      margin: 0; 
+      background: #f4f4f4;
+    }
+    /* ===== HEADER ===== */
+    header {
+      background: #1e3a8a; /* biru tua */
+      color: white;
+      padding: 20px;
+      text-align: center;
+      position: relative; /* supaya logo & tombol bisa absolute */
+    }
+    header h1 {
+      margin: 0;
+      font-size: 28px;
+    }
+    header h2 {
+      margin: 5px 0;
+      font-size: 20px;
+      color: #facc15; /* kuning emas */
+    }
+    header img {
+      position: absolute;
+      top: 10px;
+      right: 100px; /* kasih jarak biar nggak nabrak tombol */
+      width: 90px;
+      height: auto;
+    }
+    .login-btn {
+      position: absolute;
+      top: 25px;
+      right: 20px;
+      background: #f97316; /* oranye */
+      color: white;
+      padding: 6px 15px;
+      border-radius: 20px;
+      font-size: 14px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .login-btn:hover {
+      background: #ea580c;
+    }
+
+    /* ===== NAVIGASI ===== */
+    nav {
+      background: #f97316; /* oranye */
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      margin: 5px 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== SEARCH ===== */
+    .search-box {
+      margin: 20px auto;
+      text-align: center;
+    }
+    .search-box input {
+      padding: 8px;
+      width: 300px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    .search-box button {
+      padding: 9px 15px;
+      border: none;
+      background: #f97316;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .search-box button:hover {
+      background: #ea580c;
+    }
+
+    /* ===== SUBMENU ===== */
+    .subnav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      background: #e0e7ff;
+      padding: 10px 0;
+    }
+    .subnav a {
+      margin: 5px 15px;
+      text-decoration: none;
+      color: #1e3a8a;
+      font-weight: bold;
+    }
+
+    /* ===== KONTEN ===== */
+    .content {
+      padding: 20px;
+      background: white;
+      max-width: 900px;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .content h3 {
+      color: #1e3a8a;
+    }
+    .artikel {
+      margin-top: 15px;
+      border-top: 1px solid #ddd;
+      padding-top: 10px;
+    }
+    .artikel h4 {
+      margin: 5px 0;
+      color: #f97316;
+    }
+    .artikel a {
+      text-decoration: none;
+      color: #1e3a8a;
+    }
+    .artikel a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #1e3a8a;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>SMKN 1 LUBUK BATU JAYA</h1>
+    <h2>SMK BISA SMK HEBAT</h2>
+    <!-- Logo sekolah -->
+    <img src="image/LOGO SMK.jpg" alt="Logo SMKN 1 Lubuk Batu Jaya">
+  </header>
+
+  <!-- MENU UTAMA -->
+  <nav>
+    <a href="#">Beranda</a>
+    <a href="profil.html">Profil</a>
+    <a href="galeri.html">Galeri</a>
+    <a href="jurusan.html">Jurusan</a>
+    <a href="alamat.html">Alamat</a>
+  </nav>
+
+  <!-- PENCARIAN -->
+  <div class="search-box">
+    <input type="text" placeholder="Cari informasi yang anda inginkan di sini...">
+    <button>Cari</button>
+  </div>
+
+  <!-- SUBMENU -->
+  <div class="subnav">
+    <a href="kompetensi.html">Kompetensi</a>
+    <a href="visi & misi.html">Visi & Misi</a>
+    <a href="eskul.html">Ekskul</a>
+    <a href="guru.html">Guru</a>
+    <a href="agenda.html">Agenda</a>
+    <a href="pengumuman.html">Pengumuman</a>
+    <a href="prestasi.html">Prestasi</a>
+  </div>
+
+  <!-- KONTEN ARTIKEL -->
+  <div class="content">
+    <h3>Berita Sekolah</h3>
+    <div class="artikel">
+      <h4>17 Agustus - Hari Kemerdekaan</h4>
+      <p>Kegiatan upacara HUT RI ke-80 di SMKN 1 Lubuk Batu Jaya berjalan dengan khidmat...</p>
+      <a href="baca selengkapnya.html">Baca Selengkapnya</a>
+    </div>
+    <div class="artikel">
+      <h4>Tambahan</h4>
+      <p>Tanggal 12 september 2025 akan ada kegiatan memperingati Maulid nabi.</p>
+      <a href="baca selengkapnya.html">Baca Selengkapnya</a>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    &copy; 2025 SMKN 1 Lubuk Batu Jaya. Semua Hak Dilindungi. Pencipta Web: Aryptrafrnsyh
+  </footer>
+
+</body>
+</html>
